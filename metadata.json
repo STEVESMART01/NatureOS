@@ -1,0 +1,6 @@
+{
+  "name": "Parenting After Divorce",
+  "description": "The official guide and cinematic emotional journey for 'Parenting After Divorce' by Steve Smart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
